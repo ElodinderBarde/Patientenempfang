@@ -237,8 +237,8 @@ Es demonstriert sauber:
 
 ### **Kurz gesagt:**
 
-> Du hast ein **vollständig lauffähiges, strukturiertes und OOP-konformes Verwaltungssystem** gebaut,  
-> das die Wartelogik einer Notaufnahme softwaretechnisch exakt abbildet –  
-> inklusive Sortierung, Duplikatvermeidung, Polymorphie und menügesteuerter Bedienung.
+> **vollständig lauffähiges, strukturiertes und OOP-konformes Verwaltungssystem** ,  
+>  Wartelogik einer Notaufnahme –  
+>  Sortierung, Duplikatvermeidung, Polymorphie und menügesteuerter Bedienung.
 
 
